@@ -1,0 +1,144 @@
+{
+  "fixtureOnly": true,
+  "policyStatus": "Illustrative contract; not production configuration",
+  "id": "campaign-example-001",
+  "versionId": "version-example-001",
+  "status": "approved",
+  "title": "Test signup on Android Chrome",
+  "templateId": "browser-test",
+  "purpose": "Find friction in the signup flow",
+  "destinationUrl": "https://example.test/signup",
+  "instructions": [
+    {
+      "id": "open",
+      "order": 1,
+      "text": "Open the supplied test page."
+    },
+    {
+      "id": "signup",
+      "order": 2,
+      "text": "Use the permitted test details to sign up."
+    },
+    {
+      "id": "capture",
+      "order": 3,
+      "text": "Capture the final result and session code."
+    }
+  ],
+  "acceptanceCriteria": [
+    "A completed signup or a documented signup failure is valid.",
+    "Show the final result and task session code."
+  ],
+  "eligibility": {
+    "device": "android",
+    "browser": "chrome",
+    "language": "en",
+    "country": null,
+    "accountRequirement": "new_test_account"
+  },
+  "estimatedEffortMinutes": 5,
+  "completionWindowSeconds": 900,
+  "proofSchema": {
+    "version": 1,
+    "fields": [
+      {
+        "id": "phone",
+        "type": "short_text",
+        "label": "Phone model",
+        "required": true,
+        "order": 1
+      },
+      {
+        "id": "browser",
+        "type": "short_text",
+        "label": "Browser version",
+        "required": true,
+        "order": 2
+      },
+      {
+        "id": "session",
+        "type": "completion_code",
+        "label": "Session code",
+        "required": true,
+        "order": 3
+      },
+      {
+        "id": "result",
+        "type": "screenshot",
+        "label": "Final-result screenshot",
+        "helpText": "Show the final confirmation or error and session code.",
+        "required": true,
+        "order": 4,
+        "instructionIds": [
+          "capture"
+        ],
+        "validation": {
+          "minCount": 1,
+          "maxCount": 1,
+          "formats": [
+            "image/jpeg",
+            "image/png",
+            "image/webp"
+          ],
+          "maxBytesPerFile": 10485760
+        },
+        "limitStatus": "One image fixture; global max3 versus max5 unresolved"
+      },
+      {
+        "id": "worked",
+        "type": "choice",
+        "label": "Did every step work?",
+        "required": true,
+        "order": 5,
+        "options": [
+          {
+            "id": "yes",
+            "label": "Yes"
+          },
+          {
+            "id": "no",
+            "label": "No"
+          }
+        ]
+      },
+      {
+        "id": "explanation",
+        "type": "long_text",
+        "label": "Explain what happened",
+        "required": true,
+        "order": 6,
+        "visibleWhen": {
+          "fieldId": "worked",
+          "equals": "no"
+        }
+      },
+      {
+        "id": "resultLink",
+        "type": "result_link",
+        "label": "Result link",
+        "required": false,
+        "order": 7
+      }
+    ]
+  },
+  "reward": {
+    "currency": "CHANCE_DISPLAY_UNIT_UNRESOLVED",
+    "amount": "510",
+    "source": "illustrative server quote; not derived from visible proof prices"
+  },
+  "quoteReference": "quote-example-001",
+  "points": {
+    "completion": 10,
+    "failure": -20,
+    "failurePolicyId": null
+  },
+  "reviewPolicy": {
+    "reviewHours": 24,
+    "correctionRounds": 1,
+    "correctionResponseHours": 24,
+    "reReviewHours": 24,
+    "appealWindowHours": 48,
+    "appealResponseHours": 48,
+    "status": "proposed defaults"
+  }
+}

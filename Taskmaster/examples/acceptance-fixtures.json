@@ -1,0 +1,57 @@
+{
+  "fixtureOnly": true,
+  "conditions": [
+    {
+      "answers": {
+        "worked": "yes"
+      },
+      "visibleFieldIds": [
+        "phone",
+        "browser",
+        "session",
+        "result",
+        "worked",
+        "resultLink"
+      ],
+      "missingRequired": []
+    },
+    {
+      "answers": {
+        "worked": "no"
+      },
+      "visibleFieldIds": [
+        "phone",
+        "browser",
+        "session",
+        "result",
+        "worked",
+        "explanation",
+        "resultLink"
+      ],
+      "conditionalRequired": [
+        "explanation"
+      ]
+    }
+  ],
+  "quoteArithmetic": {
+    "assumption": "Entire budget buys same-currency per-result cost; no fees and no wallet contribution",
+    "budget": "10000",
+    "perResultCost": "510",
+    "acceptedResultTarget": 19,
+    "remainder": "310",
+    "invalidDisplayedTarget": 125
+  },
+  "rewardScenario": {
+    "policyChoiceForFixture": "manual_claim; requires D-03 approval before production",
+    "states": [
+      "approved",
+      "claimable",
+      "credit_processing",
+      "credited"
+    ],
+    "pointsBeforeCredit": 0,
+    "pointsAfterCredit": 10,
+    "duplicateClaimAdditionalReward": "0",
+    "duplicateClaimAdditionalPoints": 0
+  }
+}

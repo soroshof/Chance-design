@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-24",
+  "version": "0.1",
+  "reserve_per_card": {
+    "Common": "0.10",
+    "Rare": "0.60",
+    "Elite": "1.50",
+    "Unique": "4.00"
+  },
+  "fixed_activity_pool": {
+    "counts": {
+      "Common": 820,
+      "Rare": 150,
+      "Elite": 25,
+      "Unique": 5
+    },
+    "initial_probabilities": {
+      "Common": 0.82,
+      "Rare": 0.15,
+      "Elite": 0.025,
+      "Unique": 0.005
+    },
+    "total_cards": 1000,
+    "reserve": "229.50",
+    "instant_sale_only": "192.00",
+    "reserve_per_reward_average": "0.2295",
+    "independent_draw_worst_case_for_1000": "4000.00"
+  },
+  "monthly_example": {
+    "funded_pool": "1681.85",
+    "operations": "168.18",
+    "contingency": "336.37",
+    "reward_capacity": "1177.30",
+    "promised_reward_reserves": "856.50",
+    "uncommitted_reward_budget": "320.80",
+    "total_cards": 2725,
+    "cards_by_grade": {
+      "Common": 2220,
+      "Rare": 350,
+      "Elite": 125,
+      "Unique": 30
+    },
+    "completion_credits": 117,
+    "channels": [
+      {
+        "channel": "Onboarding",
+        "cards": {
+          "Common": 1000
+        },
+        "credits": 0,
+        "reserve": "100.00"
+      },
+      {
+        "channel": "Activity chest",
+        "cards": {
+          "Common": 820,
+          "Rare": 150,
+          "Elite": 25,
+          "Unique": 5
+        },
+        "credits": 0,
+        "reserve": "229.50"
+      },
+      {
+        "channel": "Collection milestone",
+        "cards": {
+          "Rare": 200
+        },
+        "credits": 0,
+        "reserve": "120.00"
+      },
+      {
+        "channel": "Elite skill challenge",
+        "cards": {
+          "Elite": 100
+        },
+        "credits": 0,
+        "reserve": "150.00"
+      },
+      {
+        "channel": "Unique journey",
+        "cards": {
+          "Unique": 25
+        },
+        "credits": 0,
+        "reserve": "100.00"
+      },
+      {
+        "channel": "Matured referrals",
+        "cards": {
+          "Common": 400
+        },
+        "credits": 0,
+        "reserve": "40.00"
+      },
+      {
+        "channel": "Completion credits",
+        "cards": {},
+        "credits": 117,
+        "reserve": "117"
+      }
+    ]
+  },
+  "sponsor_examples": [
+    {
+      "grade": "Common",
+      "settled_sponsor_receipt": "0.20",
+      "reward_reserve": "0.10",
+      "other_cost": "0.03",
+      "contribution": "0.07"
+    },
+    {
+      "grade": "Rare",
+      "settled_sponsor_receipt": "0.80",
+      "reward_reserve": "0.60",
+      "other_cost": "0.10",
+      "contribution": "0.10"
+    },
+    {
+      "grade": "Elite",
+      "settled_sponsor_receipt": "2.00",
+      "reward_reserve": "1.50",
+      "other_cost": "0.20",
+      "contribution": "0.30"
+    },
+    {
+      "grade": "Unique",
+      "settled_sponsor_receipt": "5.50",
+      "reward_reserve": "4.00",
+      "other_cost": "0.50",
+      "contribution": "1.00"
+    }
+  ],
+  "universal_entitlement_stress": {
+    "monthly_bundle": "1.90",
+    "ninety_day_maximum_per_user": "11.20",
+    "fifty_thousand_monthly_bundles": "95000.00"
+  },
+  "notes": [
+    "Initial fixed-pool grade shares are not a permanent independent RNG probability",
+    "All cashable reward grades use identical base values regardless of origin",
+    "All offered missions require precommitted reserve",
+    "Counts assume nonoverlapping valid award slots and checked user caps",
+    "Operational estimates do not establish demand or incremental profitability"
+  ]
+}

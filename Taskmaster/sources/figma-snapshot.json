@@ -1,0 +1,651 @@
+{
+  "surfaces": [
+    [
+      {
+        "id": "11012:21871",
+        "name": "TMP01 / promote",
+        "text": [
+          "Chance (Beta)",
+          "Promote",
+          "Taskmaster",
+          "Add Campagin",
+          "All",
+          "Active",
+          "Finished",
+          "Drafts",
+          "Search Campaigns…",
+          "Test signup on Android Chrome",
+          "Active",
+          "Details",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "Budget",
+          "100K",
+          "Progress",
+          "124 / 4500",
+          "Test signup on Android Chrome",
+          "Finished",
+          "Run Again",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "Budget",
+          "100K",
+          "Progress",
+          "4500 / 4500",
+          "Test signup on Android Chrome",
+          "Draft",
+          "Edit",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "Budget",
+          "100K",
+          "Progress",
+          "124 / 4500",
+          "Issues:",
+          "Title is not relevant to the task"
+        ]
+      },
+      {
+        "id": "11017:30542",
+        "name": "TMP01 / add-Describe the job",
+        "text": [
+          "Chance (Beta)",
+          "Add new Campagin",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Describe the job",
+          "Browser / device test ",
+          "Task template",
+          "Test signup on Android Chrome",
+          "Campaign title *",
+          "https://example.test/signup",
+          "Destination link *",
+          "Find friction in our signup flow",
+          "Purpose *",
+          "1. Open the test page.\n2. Sign up with permitted test details.\n3. Open the confirmation screen.\n4. Save the session code and result.",
+          "Numbered instructions *",
+          "Accept completed signup or a documented signup failure. Evidence must show the final result and session code.",
+          "Acceptance criteria *",
+          "5 minutes",
+          "Estimated effort",
+          "Set Eligibility (optional)",
+          "Android phone",
+          "Device",
+          "Chrome",
+          "Browser",
+          "English",
+          "Language",
+          "Any country",
+          "Country",
+          "New test account",
+          "Account requirement",
+          "Continue"
+        ]
+      },
+      {
+        "id": "11017:38070",
+        "name": "TMP01 / add-Define Proof",
+        "text": [
+          "Chance (Beta)",
+          "Add new Campagin",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Define Proof",
+          "Reviewed by Chance management",
+          "+150",
+          "Request only the evidence needed to verify your acceptance criteria.",
+          "Final-result screenshot",
+          "+100",
+          "One screenshot of final result",
+          "Multiple screenshot",
+          "+100",
+          "Sending Up to 5 images from different steps. you need mention steps in the description.",
+          "Phone model",
+          "+50",
+          "Short answer",
+          "Browser version",
+          "+50",
+          "Short answer",
+          "Session code",
+          "+50",
+          "Add if Task have a unique code",
+          "Question: Did every step work?",
+          "+50",
+          "Yes or no answer ",
+          "Question: Explain what happened",
+          "+50",
+          "Long answer · Required only if No",
+          "Result link",
+          "+50",
+          "If there is any link of result that user can share",
+          "Each task budget:",
+          "510",
+          "Continue"
+        ]
+      },
+      {
+        "id": "11019:38683",
+        "name": "TMP01 / add-Add Budget",
+        "text": [
+          "Chance (Beta)",
+          "Add new Campagin",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Add Budget",
+          "10,000",
+          "Budget",
+          "Start at 1000 $CHANCE",
+          "You need to pay",
+          "$23.12",
+          "Preview and Finalization",
+          "Each task budget:",
+          "510",
+          "Your wallet balance",
+          "1450",
+          "Total Tasks to done",
+          "~125"
+        ]
+      },
+      {
+        "id": "11021:38895",
+        "name": "TMP01 / add-Preview and Finalization",
+        "text": [
+          "Chance (Beta)",
+          "Add new Campagin",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Preview and Finalization",
+          "You need to pay",
+          "$23.12",
+          "Purchase and start campaign",
+          "Test signup on Android Chrome",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+510",
+          "+10 Points",
+          "Let's do",
+          "Preview",
+          "Total budget ",
+          "10,000",
+          "Each task budget:",
+          "510",
+          "Your wallet balance",
+          "1450",
+          "Total Tasks to done",
+          "~125"
+        ]
+      },
+      {
+        "id": "11021:39005",
+        "name": "TMP01 / add-done",
+        "text": [
+          "Chance (Beta)",
+          "Payment successful",
+          "Transaction id : TMP1232213",
+          "Test signup on Android Chrome",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+510",
+          "+10 Points",
+          "Let's do",
+          "Preview",
+          "Your campaign will list after review",
+          "Add new",
+          "Home page"
+        ]
+      },
+      {
+        "id": "11021:43838",
+        "name": "TMP01 / add-done",
+        "text": [
+          "Chance (Beta)",
+          "Payment Failed!",
+          "Transaction id : TMP1232213",
+          "Test signup on Android Chrome",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+510",
+          "+10 Points",
+          "Let's do",
+          "Preview",
+          "Add new",
+          "Home page",
+          "Your campaign will list after review"
+        ]
+      },
+      {
+        "id": "10934:38648",
+        "name": "TM01 / my tasks",
+        "text": [
+          "Chance (Beta)",
+          "Task Masters",
+          "Leaderboard",
+          "Browse",
+          "My Tasks",
+          "Search jobs…",
+          "Test signup on Android Chrome",
+          "29:48 remaining",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+500",
+          "+10 Points",
+          "Continue",
+          "Test signup on Android Chrome",
+          "Done",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+500",
+          "+10 Points",
+          "Claim",
+          "Test signup on Android Chrome",
+          "Done",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android",
+          "+500",
+          "+10 Points",
+          "Claimed",
+          "Test signup on Android Chrome",
+          "Failed",
+          "-20 Points",
+          "Reason: running out of time!",
+          "Proofs",
+          "Screenshot Session code",
+          "Requires",
+          "15 min time\nChrome android"
+        ]
+      },
+      {
+        "id": "10957:20149",
+        "name": "TM01 / leaderboard",
+        "text": [
+          "Chance (Beta)",
+          "Task Masters Leaderboard",
+          "Season will ends in:",
+          "19",
+          "Days",
+          "05",
+          "Hours",
+          "12",
+          "Minutes",
+          "05",
+          "Seconds",
+          "1",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1154 Points",
+          " Reward",
+          "2",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "3",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "4",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "5",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "6",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "7",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward",
+          "8",
+          "Rebeca",
+          "R4...23G7",
+          "Total points earned",
+          "1054 Points",
+          " Reward"
+        ]
+      }
+    ]
+  ],
+  "design": [
+    {
+      "components": [
+        {
+          "id": "6:206",
+          "name": "topAppBar",
+          "key": "d9b43d9b6c2559fa1ca8d6b7a089e3171076da9a"
+        },
+        {
+          "id": "6:222",
+          "name": "Filled / Kebabmenu Icon",
+          "key": "9c4a545fe3a5ce408d5ae21ab61ab31938b73fe6"
+        },
+        {
+          "id": "6:224",
+          "name": "Filled / Cross Icon",
+          "key": "d1ba5187b4207ec65175c9531a4c2c0f6a6f4b2e"
+        },
+        {
+          "id": "37:3395",
+          "name": "Property 1=Scrolling",
+          "key": "e4f5e8dc008dda8d7812a458ec0a36227c79105a"
+        },
+        {
+          "id": "23:1928",
+          "name": "Property 1=Default",
+          "key": "5c6c42ebd6b9677e31690b129279dc784d894693"
+        },
+        {
+          "id": "23:1940",
+          "name": "Property 1=disable",
+          "key": "2cc11df486baed7257c17be03360081a5431408b"
+        },
+        {
+          "id": "56:5766",
+          "name": "name=Arrow back Icon",
+          "key": "affe806d667cb96d638b0aec807ee6c4d3dc1b17"
+        },
+        {
+          "id": "11017:30688",
+          "name": "Property 1=current",
+          "key": "c829a7ad1d25d317611e323540344b00b259634d"
+        },
+        {
+          "id": "1678:19656",
+          "name": "name=Arrow Forward",
+          "key": "6d9080ffabf68bff29b29f3f9a5975ea21d19fcb"
+        },
+        {
+          "id": "11017:30689",
+          "name": "Property 1=dis",
+          "key": "f5c24bac2f8e2c80b0436424292d781141e40c8e"
+        },
+        {
+          "id": "56:5821",
+          "name": "Property 1=selBox",
+          "key": "b04a46354435a11123f34cf4d8871692cff09e07"
+        },
+        {
+          "id": "11017:37232",
+          "name": "name=chevron-ritht",
+          "key": "124db0644f8a17f895788e09950d5a8274347b15"
+        },
+        {
+          "id": "56:6744",
+          "name": "Property 1=def",
+          "key": "ed2a836b663e69bff1a075e30a27cc65392aaed4"
+        },
+        {
+          "id": "23:1897",
+          "name": "Property 1=default",
+          "key": "74c0288c755da2747bec51ce775cd0b85abc89f6"
+        },
+        {
+          "id": "11017:30690",
+          "name": "Property 1=done",
+          "key": "50752174e1bcd6aa7c4c941af72765b9399bf4ce"
+        },
+        {
+          "id": "11017:38395",
+          "name": "Property 1=UNCHECK",
+          "key": "3a28a679a7e68a625086a4e5010f7e05e7f08b86"
+        },
+        {
+          "id": "11017:38396",
+          "name": "Property 1=CHECKED",
+          "key": "90b5a9277fd3699e132c5ebc2851fe778318dc31"
+        },
+        {
+          "id": "56:5836",
+          "name": "Property 1=selected",
+          "key": "f933f0bef30fe35604f41d28f088f54f3c111275"
+        },
+        {
+          "id": "18:1488",
+          "name": "27/currency",
+          "key": "54bf7910d7d309913a8acfe6c303eb16ebb465db"
+        }
+      ],
+      "styles": [
+        {
+          "id": "S:dd30df0955fb9d6aca979fd0a7c95cecde87fabe,",
+          "name": "heading/medium"
+        },
+        {
+          "id": "S:66f56bc8bad35fa94bc8a49df8c49b838b0af863,",
+          "name": "body/large"
+        },
+        {
+          "id": "S:52705631c8551bd69074d74da52131454fdcac6b,",
+          "name": "body/medium"
+        },
+        {
+          "id": "S:d40b0d1817005771b15512bdab66e3de99d204bf,",
+          "name": "heading/small"
+        },
+        {
+          "id": "S:636cfff54cb8c8551e1b40e5f845b7f922e86c9b,",
+          "name": "body/small"
+        },
+        {
+          "id": "S:0f6c4737b04a7685c41bf8cce5ca98f602cda70c,",
+          "name": "caption/large"
+        }
+      ],
+      "variables": [
+        {
+          "id": "VariableID:6:465",
+          "name": "M",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 8
+          }
+        },
+        {
+          "id": "VariableID:6:468",
+          "name": "S",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 6
+          }
+        },
+        {
+          "id": "VariableID:547:6311",
+          "name": "XS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 2
+          }
+        },
+        {
+          "id": "VariableID:547:6319",
+          "name": "LS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 14
+          }
+        },
+        {
+          "id": "VariableID:547:6314",
+          "name": "S",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 6
+          }
+        },
+        {
+          "id": "VariableID:624:6413",
+          "name": "L",
+          "type": "FLOAT",
+          "values": {
+            "2:0": 16
+          }
+        },
+        {
+          "id": "VariableID:547:6317",
+          "name": "MS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 8
+          }
+        },
+        {
+          "id": "VariableID:9:1088",
+          "name": "M",
+          "type": "FLOAT",
+          "values": {
+            "2:0": 7
+          }
+        },
+        {
+          "id": "VariableID:547:6318",
+          "name": "M",
+          "type": "FLOAT",
+          "values": {
+            "2:0": 7
+          }
+        },
+        {
+          "id": "VariableID:9:1087",
+          "name": "XS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 2
+          }
+        },
+        {
+          "id": "VariableID:6:467",
+          "name": "L",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 16
+          }
+        },
+        {
+          "id": "VariableID:6:579",
+          "name": "S",
+          "type": "FLOAT",
+          "values": {
+            "2:0": 4
+          }
+        },
+        {
+          "id": "VariableID:9:1082",
+          "name": "MS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 10
+          }
+        },
+        {
+          "id": "VariableID:9:1086",
+          "name": "M",
+          "type": "FLOAT",
+          "values": {
+            "2020:0": 28
+          }
+        },
+        {
+          "id": "VariableID:547:6313",
+          "name": "L",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 16
+          }
+        },
+        {
+          "id": "VariableID:6:578",
+          "name": "LS",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 14
+          }
+        },
+        {
+          "id": "VariableID:547:6312",
+          "name": "M",
+          "type": "FLOAT",
+          "values": {
+            "75:0": 10
+          }
+        },
+        {
+          "id": "VariableID:9:1085",
+          "name": "L",
+          "type": "FLOAT",
+          "values": {
+            "2020:0": 36
+          }
+        }
+      ],
+      "surface": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.1274999976158142,
+            "g": 0.15000000596046448,
+            "b": 0.1337946355342865
+          },
+          "boundVariables": {}
+        }
+      ],
+      "background": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.06399999558925629,
+            "g": 0.07999999821186066,
+            "b": 0.06847618520259857
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ]
+}

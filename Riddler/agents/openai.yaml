@@ -1,0 +1,4 @@
+interface:
+  display_name: "Missing Clover Riddler"
+  short_description: "Create and verify unique Missing Clover quizzes"
+  default_prompt: "Use $missing-clover-riddler to create a verified three-box Lucky Quiz for Chance."

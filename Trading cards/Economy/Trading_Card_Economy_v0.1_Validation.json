@@ -1,0 +1,84 @@
+{
+  "model_version": "0.1",
+  "date": "2026-10-24",
+  "grade_compositions_checked": 286,
+  "all_badges_covered_by_card_reserves": true,
+  "all_marketplace_only_sets_nonprofitable_at_floor_before_fees": true,
+  "all_marketplace_only_sets_strictly_loss_making_after_two_percent_withdrawal_fee": true,
+  "pack_results": [
+    {
+      "name": "Standard",
+      "price": "0.90",
+      "expected_card_reserve": "0.150",
+      "expected_instant_sell": "0.140",
+      "payment_allowance": "0.05310",
+      "fraud_allowance": "0.0180",
+      "service_allowance": "0.0270",
+      "contribution_before_promos": "0.65190",
+      "margin_percent": "72.43333333333333333333333333",
+      "after_5_percent_promo_allocation": "0.6193050"
+    },
+    {
+      "name": "Special",
+      "price": "3.90",
+      "expected_card_reserve": "2.070",
+      "expected_instant_sell": "1.650",
+      "payment_allowance": "0.23010",
+      "fraud_allowance": "0.0780",
+      "service_allowance": "0.1170",
+      "contribution_before_promos": "1.40490",
+      "margin_percent": "36.02307692307692307692307692",
+      "after_5_percent_promo_allocation": "1.3346550"
+    },
+    {
+      "name": "Exclusive",
+      "price": "5.90",
+      "expected_card_reserve": "4.750",
+      "expected_instant_sell": "3.10",
+      "payment_allowance": "0.34810",
+      "fraud_allowance": "0.1180",
+      "service_allowance": "0.1770",
+      "contribution_before_promos": "0.50690",
+      "margin_percent": "8.591525423728813559322033898",
+      "after_5_percent_promo_allocation": "0.4815550"
+    }
+  ],
+  "monthly_example": {
+    "pack_spend": "107000.00",
+    "reserved_card_liability": "69700.000",
+    "contribution_before_promos": "25637.00000",
+    "market_fees": "2000.00",
+    "promo_budget": "1681.8500000",
+    "contribution_after_promos_before_fixed_cost_tax": "25955.1500000"
+  },
+  "exclusive_stress": [
+    {
+      "unique_probability": "0.10",
+      "reserve": "4.750",
+      "contribution": "0.5069"
+    },
+    {
+      "unique_probability": "0.20",
+      "reserve": "5.000",
+      "contribution": "0.2569"
+    },
+    {
+      "unique_probability": "0.30",
+      "reserve": "5.250",
+      "contribution": "0.0069"
+    },
+    {
+      "unique_probability": "0.40",
+      "reserve": "5.500",
+      "contribution": "-0.2431"
+    }
+  ],
+  "assumptions": [
+    "All sold packs are opened",
+    "Pack sales recognized only once, not again at wallet deposit",
+    "Funded promo promises only",
+    "No unbudgeted taxes, app-store fees or supplier charges",
+    "No marketplace or withdrawal fee income needed for positive paid pack contribution"
+  ],
+  "not_a_profit_guarantee": true
+}

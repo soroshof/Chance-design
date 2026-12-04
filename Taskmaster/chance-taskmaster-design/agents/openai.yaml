@@ -1,0 +1,6 @@
+interface:
+  display_name: "Chance Task Masters"
+  short_description: "Task Masters design system and product behavior"
+  default_prompt: "Use $chance-taskmaster-design to design or implement Task Masters from the final Chance surfaces and versioned task contract."
+policy:
+  allow_implicit_invocation: true

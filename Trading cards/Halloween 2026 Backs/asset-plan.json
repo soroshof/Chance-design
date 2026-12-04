@@ -1,0 +1,762 @@
+[
+  {
+    "key": "01-01",
+    "variant": "Cursed city",
+    "name": "Count Vampire",
+    "scene": "moonlit citadel terrace above a sprawling gothic river city, distant pointed castle towers, wet limestone balustrade, restrained crimson roses climbing black iron, silver storm clouds",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: moonlit citadel terrace above a sprawling gothic river city, distant pointed castle towers, wet limestone balustrade, restrained crimson roses climbing black iron, silver storm clouds. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44734",
+    "lore": "Born of crimson crystal and midnight, the Count drinks the fear of every guest who crosses his threshold. In the Cursed City, where black flames light the crooked streets, no door stays barred against him and no bell tolls without his leave.",
+    "generatedNode": "1044:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/85e69902-25ff-48de-9169-aeb428f93d49.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "8661328ec76ba4b76123621aebbf0381f8ad25e2"
+  },
+  {
+    "key": "01-02",
+    "variant": "Cursed city",
+    "name": "Masked Killer",
+    "scene": "rain-soaked narrow cobbled alley below the citadel, crooked slate roofs, iron fire escapes, one weak amber streetlamp and an open archway into fog",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: rain-soaked narrow cobbled alley below the citadel, crooked slate roofs, iron fire escapes, one weak amber streetlamp and an open archway into fog. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44735",
+    "lore": "When the citadel bells fall silent, footsteps begin in the lower streets. The Masked Killer knows every locked passage in the Cursed City. By morning, one more lantern burns beside a door that no one remembers opening.",
+    "generatedNode": "1045:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/abdffabf-3a19-4db2-80f3-228449f5a2db.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "8f6478d8f7b141853ee377d257ecc438de71b60c"
+  },
+  {
+    "key": "01-03",
+    "variant": "Cursed city",
+    "name": "Scarecrow",
+    "scene": "abandoned cornfield outside the city, broken wooden fence, crooked windmill at far edge, dried stalks and mist, distant warm city lights across dark fields",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned cornfield outside the city, broken wooden fence, crooked windmill at far edge, dried stalks and mist, distant warm city lights across dark fields. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44736",
+    "lore": "The last harvest never reached the city. Its watchman still counts the empty wagons beyond the western gate, stitching names into his straw. When the wind crosses the corn, the Scarecrow answers in voices the farmers buried.",
+    "generatedNode": "1045:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/1557c0cd-c1f1-4a80-81c5-796768d417ef.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "45b6fe0843c93c9aa3b82974cd2c8cc912abced0"
+  },
+  {
+    "key": "01-04",
+    "variant": "Cursed city",
+    "name": "Undead Monster",
+    "scene": "abandoned lightning laboratory with giant copper coils, glass roof and wet stone floor, weak blue arcs bridging old conductors and distant smokestacks",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned lightning laboratory with giant copper coils, glass roof and wet stone floor, weak blue arcs bridging old conductors and distant smokestacks. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44737",
+    "lore": "The tower was built to steal fire from the storm. It gave the city a living engine instead. Bound by copper and old stitches, the Undead Monster wakes whenever lightning touches the spire, remembering a name no record keeps.",
+    "generatedNode": "1045:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/716d1365-93f7-4ccc-bf74-dfa431a33d07.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "6bbd3dcd813d02597bc2bac372e721e8d587a814"
+  },
+  {
+    "key": "01-05",
+    "variant": "Cursed city",
+    "name": "Grim Reaper",
+    "scene": "ancient hillside graveyard of leaning slate headstones and empty open gates, cypress trees, ruined mausoleum and pale moon through storm clouds",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ancient hillside graveyard of leaning slate headstones and empty open gates, cypress trees, ruined mausoleum and pale moon through storm clouds. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44738",
+    "lore": "Above the Cursed City, every grave faces the river. The Grim Reaper walks between them without leaving tracks. When a new bell rings below, he opens the cemetery gate and waits for someone who has not yet learned to come.",
+    "generatedNode": "1045:5149",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/477e5cca-5209-42c2-8633-a49bcad3800e.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "cbe67c9e43d384f0c58f2219f2c82a3b51b5186e"
+  },
+  {
+    "key": "01-06",
+    "variant": "Cursed city",
+    "name": "Possessed Doll",
+    "scene": "deserted Victorian toy workshop at night, miniature wooden stage, sewing tools, gears and empty shelves, dying candlelight, no dolls or faces",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: deserted Victorian toy workshop at night, miniature wooden stage, sewing tools, gears and empty shelves, dying candlelight, no dolls or faces. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44739",
+    "lore": "The toymaker locked his workshop from outside, but its music never stopped. Each night, the Possessed Doll moves one empty chair toward the door. The city has forgotten its maker; the smallest toy still remembers his promise.",
+    "generatedNode": "1045:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/9dc174b4-a7f2-499e-9a57-eebe38bacc13.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "2b6a71923fec9275ee4d39c752a68a5676a82168"
+  },
+  {
+    "key": "01-07",
+    "variant": "Cursed city",
+    "name": "Headless Horseman",
+    "scene": "old stone bridge leading from city gate into a black autumn wood, wet cobbles and scattered leaves, a distant solitary pumpkin lantern, no rider or horse",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: old stone bridge leading from city gate into a black autumn wood, wet cobbles and scattered leaves, a distant solitary pumpkin lantern, no rider or horse. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44740",
+    "lore": "No toll is collected at the old bridge after sunset. The Headless Horseman rides its stones seeking the oath sworn beneath them. A pumpkin flame marks his approach, and every broken promise in the city grows warm.",
+    "generatedNode": "1045:5150",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/a4ff4527-b561-4642-8a74-7afabb9e7d12.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "4159c431c76c9181aeb3cb68c9e3e54a7f6e0c66"
+  },
+  {
+    "key": "01-08",
+    "variant": "Cursed city",
+    "name": "Cursed Nun",
+    "scene": "ruined gothic cathedral nave, broken stained glass, empty choir stalls, votive candles, cold mist under vaulted ribs, fallen dark rose petals",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ruined gothic cathedral nave, broken stained glass, empty choir stalls, votive candles, cold mist under vaulted ribs, fallen dark rose petals. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44741",
+    "lore": "The cathedral lost its choir in a single midnight service. The Cursed Nun still keeps their places, lighting a candle for each voice. Anyone who answers her whispered prayer hears their own name added to the hymn.",
+    "generatedNode": "1045:5151",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/69b9794a-c0ef-4848-80e7-61d386a7cc3f.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "48d7fab2be1f9c49ec8b694f91da8ec05f5c3640"
+  },
+  {
+    "key": "01-09",
+    "variant": "Cursed city",
+    "name": "Evil Clown",
+    "scene": "deserted carnival midway beside the river, sagging striped tents, silent carousel canopy without animals, unlit booths, scattered paper tickets and dim amber bulbs",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: deserted carnival midway beside the river, sagging striped tents, silent carousel canopy without animals, unlit booths, scattered paper tickets and dim amber bulbs. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44742",
+    "lore": "The carnival closed when its final audience failed to leave. Beneath the rotting awnings, the Evil Clown rehearses for them still. His laughter travels along the river, arriving at the city long before the music begins.",
+    "generatedNode": "1045:5152",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/f05e1d01-e9d5-49e9-a56c-ddf395158b01.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "1c98e548794a8b69a6e49991db7a84e431038bfe"
+  },
+  {
+    "key": "01-10",
+    "variant": "Cursed city",
+    "name": "Wheel Ghost",
+    "scene": "ancient stone well in a flooded courtyard, broken gothic arches, dark still water and floating white petals, pale blue mist, no apparitions",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ancient stone well in a flooded courtyard, broken gothic arches, dark still water and floating white petals, pale blue mist, no apparitions. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44743",
+    "lore": "The courtyard well has no bottom that a rope can find. The Wheel Ghost rises when its water reflects a window long bricked shut. She searches the sleeping city for the hand that let go, leaving wet circles at every threshold.",
+    "generatedNode": "1045:5153",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/0bcad9a7-2216-4f4b-b210-3289f2bacd14.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "f6cfe5848127bea490233f6d3df19c73a4f45e73"
+  },
+  {
+    "key": "02-01",
+    "variant": "Veil of Ruin",
+    "name": "Count Vampire",
+    "scene": "abandoned winter conservatory with shattered tall glass arches, frost-covered crimson thorn vines, snow-dusted urns, pale pink dusk over distant city roofs",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned winter conservatory with shattered tall glass arches, frost-covered crimson thorn vines, snow-dusted urns, pale pink dusk over distant city roofs. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44744",
+    "lore": "Frost has sealed the Count's thorn court, yet its crimson roses keep blooming. Each flower holds a promise made before the city fell. He tends them beneath broken glass, waiting for the one guest whose vow has never withered.",
+    "generatedNode": "1045:5155",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/04e192d3-a5a9-414b-854c-deacca1da329.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "14c507e06bbbdd51d7c78ca91a3a6be793c787d3"
+  },
+  {
+    "key": "02-02",
+    "variant": "Veil of Ruin",
+    "name": "Masked Killer",
+    "scene": "deserted Victorian railway station inside the ruined city, huge stopped clock, iron ribs and rain-glazed platforms, dim amber lanterns reflected on stone",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: deserted Victorian railway station inside the ruined city, huge stopped clock, iron ribs and rain-glazed platforms, dim amber lanterns reflected on stone. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44745",
+    "lore": "No train has entered the ruined station for years, but one platform stays swept clean. The Masked Killer waits beneath its stopped clock. When the signal changes, the rain carries footsteps toward a journey with no return.",
+    "generatedNode": "1045:5154",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/5941e086-a8c8-4d68-b50c-fd70613d2a68.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "47152fbf5fb84a50c84ea0ebec9a7f9e3bafa737"
+  },
+  {
+    "key": "02-03",
+    "variant": "Veil of Ruin",
+    "name": "Scarecrow",
+    "scene": "flooded overgrown apple orchard, exposed tangled roots and fallen copper leaves, broken fruit carts, sparse moss-covered trees and a distant ruined wall",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: flooded overgrown apple orchard, exposed tangled roots and fallen copper leaves, broken fruit carts, sparse moss-covered trees and a distant ruined wall. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44746",
+    "lore": "The orchard drowned before its fruit could ripen. The Scarecrow bound its roots around his hollow ribs and stood watch over the water. Now every fallen apple carries a seed from a harvest the ruined city has yet to endure.",
+    "generatedNode": "1045:5156",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/735d3755-b844-4d7d-9e17-aa75ef5454b6.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "506ef49f67cb3d149cb5cc53ca909d27132801c5"
+  },
+  {
+    "key": "02-04",
+    "variant": "Veil of Ruin",
+    "name": "Undead Monster",
+    "scene": "abandoned hydroelectric turbine hall, riveted copper machinery, wet basalt floor, hanging cables, turquoise electrical glow and rain beyond high windows",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned hydroelectric turbine hall, riveted copper machinery, wet basalt floor, hanging cables, turquoise electrical glow and rain beyond high windows. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44747",
+    "lore": "The river still turns the turbines beneath the fallen city. In their copper chambers, the Undead Monster follows a pulse older than his borrowed heart. Each surge restores a memory, and each memory brings the ruin closer.",
+    "generatedNode": "1045:5157",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/311daee6-7607-4bc9-bf91-a5b438e3a3a7.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "571822c58b054775fc55ab44ed19556481301971"
+  },
+  {
+    "key": "02-05",
+    "variant": "Veil of Ruin",
+    "name": "Grim Reaper",
+    "scene": "interior of a ruined astronomical clock tower, huge weathered brass gears and hanging chains around an empty stone stair, dust in a thin beam of moonlight",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: interior of a ruined astronomical clock tower, huge weathered brass gears and hanging chains around an empty stone stair, dust in a thin beam of moonlight. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44748",
+    "lore": "Inside the broken clock tower, the Grim Reaper keeps the hours that never happened. He turns no gears and rings no bell. Yet those who sleep beneath its shadow wake with a memory of the day they were meant to die.",
+    "generatedNode": "1049:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/5f091bb8-cca4-4f64-98f0-fa149076534a.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "251799920099da5ca2659e2effccb47767063cc6"
+  },
+  {
+    "key": "02-06",
+    "variant": "Veil of Ruin",
+    "name": "Possessed Doll",
+    "scene": "abandoned automaton theatre workshop, empty tiny velvet stage, brass clock gears and spool mechanisms, teal windowlight, candle glow, no toys or figures",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned automaton theatre workshop, empty tiny velvet stage, brass clock gears and spool mechanisms, teal windowlight, candle glow, no toys or figures. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44749",
+    "lore": "The little theatre once made its wooden audience applaud by clockwork. The Possessed Doll learned the rhythm before the gears failed. It now winds the empty stage each night, preparing an encore for the hands that made it.",
+    "generatedNode": "1049:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/96c1ee44-2c11-4095-af61-1dc4a0da8fb2.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "37256c4071a7c088a5a41ec10e903a8c588f1d46"
+  },
+  {
+    "key": "02-07",
+    "variant": "Veil of Ruin",
+    "name": "Headless Horseman",
+    "scene": "burned woodland causeway beside a ruined town, charred bare branches and cooled black ash, drifting embers, distant fire-reflected storm clouds",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: burned woodland causeway beside a ruined town, charred bare branches and cooled black ash, drifting embers, distant fire-reflected storm clouds. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44750",
+    "lore": "A road of ash runs through the forest where the last army vanished. The Headless Horseman follows its cooling embers, carrying a flame that will not die. At each ruined milestone, he pauses to count riders who never follow.",
+    "generatedNode": "1049:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/bf86f853-d147-42a0-b1cf-e32e78d42d2b.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "070ad71ac9cc05ef1df060a66aa5884960a7951b"
+  },
+  {
+    "key": "02-08",
+    "variant": "Veil of Ruin",
+    "name": "Cursed Nun",
+    "scene": "roofless monastery cloister with shattered rose windows, colored glass scattered across wet stone, climbing ivy, a quiet empty altar in fading violet light",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: roofless monastery cloister with shattered rose windows, colored glass scattered across wet stone, climbing ivy, a quiet empty altar in fading violet light. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44751",
+    "lore": "The monastery windows broke without a sound. The Cursed Nun gathered their colors into her prayers and waited beneath the open roof. At dusk, the scattered glass shows a congregation still kneeling in the rooms that fell.",
+    "generatedNode": "1049:5149",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/daf9bd7a-cb5d-4ac3-909f-319546196a5c.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "53adece829748f9c398d55751b5129513e657997"
+  },
+  {
+    "key": "02-09",
+    "variant": "Veil of Ruin",
+    "name": "Evil Clown",
+    "scene": "ruined opera house, torn crimson curtains, empty carved balconies, a cracked stage and fallen gold ornaments, teal rain beyond a broken skylight",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ruined opera house, torn crimson curtains, empty carved balconies, a cracked stage and fallen gold ornaments, teal rain beyond a broken skylight. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44752",
+    "lore": "The opera's final act ended before the curtain dropped. The Evil Clown has kept it open ever since, bowing to empty balconies. In the ruin, each stolen laugh repairs one golden ornament and loosens another stone above.",
+    "generatedNode": "1049:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/4ed69445-f6f5-4bcc-97dd-074d893ff316.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "22cdf925c94ee1996f145ac330deb3859c302cc9"
+  },
+  {
+    "key": "02-10",
+    "variant": "Veil of Ruin",
+    "name": "Wheel Ghost",
+    "scene": "submerged ruined bathhouse, cracked blue-white tiles and broken stone arches, shallow reflective water, drifting white petals, cool indigo moonlight",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: submerged ruined bathhouse, cracked blue-white tiles and broken stone arches, shallow reflective water, drifting white petals, cool indigo moonlight. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44753",
+    "lore": "The bathhouse filled from below after its doors were sealed. The Wheel Ghost drifts through its broken arches, tracing names beneath the water. Each ripple carries a forgotten voice toward the city drains, but never her own.",
+    "generatedNode": "1049:5150",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/c936744c-30ec-46f5-bc3a-427e21d1326a.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "4d9c52a852b48360e9d52e2239f5e5b7bfb40e49"
+  },
+  {
+    "key": "03-01",
+    "variant": "twilight Covenant",
+    "name": "Count Vampire",
+    "scene": "fortified river-gate terrace above a curving canal, wet limestone parapet and black slate roofs, distant citadel, last amber sunset over blue-hour water",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: fortified river-gate terrace above a curving canal, wet limestone parapet and black slate roofs, distant citadel, last amber sunset over blue-hour water. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44754",
+    "lore": "From the river gate, the Count watches amber windows wake along the canal. Every barge enters under his protection, and every captain owes him a secret. At twilight, the water carries their bargains beneath the city's bridges.",
+    "generatedNode": "1049:5151",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/9fe544c1-a167-4dab-8f2c-68e207f03f4b.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "b37e1a6342f0994d0f56c4845c43a076338cd99f"
+  },
+  {
+    "key": "03-02",
+    "variant": "twilight Covenant",
+    "name": "Masked Killer",
+    "scene": "slate rooftop route above the old river district, chimney silhouettes, narrow iron walkway, amber windows below, citadel faint in dusk, no silhouette figures",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: slate rooftop route above the old river district, chimney silhouettes, narrow iron walkway, amber windows below, citadel faint in dusk, no silhouette figures. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44755",
+    "lore": "The Masked Killer follows the slate roofs above the canal, guided by windows that darken one by one. He never crosses the Count's terrace. Whatever bargain keeps him below the citadel was made before either name was known.",
+    "generatedNode": "1053:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/788a0f33-814a-4b65-a48a-9cb03c16783a.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "0c99f115c336cc4ed704da4e8c6bd40bbe659164"
+  },
+  {
+    "key": "03-03",
+    "variant": "twilight Covenant",
+    "name": "Scarecrow",
+    "scene": "orchard road at the city's rural edge, mossy stone wall and harvest fence, old toll-road milestone, golden leaves and river fog, last light on distant roofs",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: orchard road at the city's rural edge, mossy stone wall and harvest fence, old toll-road milestone, golden leaves and river fog, last light on distant roofs. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44756",
+    "lore": "The orchard road feeds the city's evening markets. Its Scarecrow lets every laden cart pass, but counts the empty ones returning. When a wheel comes home without its driver, he ties another strip of cloth to the harvest fence.",
+    "generatedNode": "1053:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/b4bcccb5-5cc9-4516-b9b2-5fc9ebe6371b.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "84d3c67a551d6c240085951260bbc381aa410983"
+  },
+  {
+    "key": "03-04",
+    "variant": "twilight Covenant",
+    "name": "Undead Monster",
+    "scene": "industrial spillway below the city, enormous sluice wheels and copper pipes, white water across dark stone, weak blue electrical flicker, evening haze",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: industrial spillway below the city, enormous sluice wheels and copper pipes, white water across dark stone, weak blue electrical flicker, evening haze. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44757",
+    "lore": "Below the floodgate, the Undead Monster keeps the spillway open with hands built for ruin. The city calls the steady current a miracle. Only the drowned district remembers who taught its silent keeper to fear rising water.",
+    "generatedNode": "1053:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/ffcd49fe-256d-452c-a5df-d44e1c326318.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "d0449a47d8645130862c1f771a8ce9e96dbbe613"
+  },
+  {
+    "key": "03-05",
+    "variant": "twilight Covenant",
+    "name": "Grim Reaper",
+    "scene": "quiet riverside ferry landing below an old cemetery, empty weathered boat tied to iron post, narrow stair leading to headstones, silvery dusk and still water",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: quiet riverside ferry landing below an old cemetery, empty weathered boat tied to iron post, narrow stair leading to headstones, silvery dusk and still water. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44758",
+    "lore": "The ferry at the quiet reach charges no coin after dusk. The Grim Reaper waits beside it while the cemetery lights fade upstream. One empty seat is always reserved for a passenger whose name the river refuses to surrender.",
+    "generatedNode": "1053:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/6b8c363a-9830-4050-b496-e33bbc6002f5.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "0e188b1232f77d4800cc20f811bf4da82e5eb1b0"
+  },
+  {
+    "key": "03-06",
+    "variant": "twilight Covenant",
+    "name": "Possessed Doll",
+    "scene": "toy-shop delivery wharf behind the canal fair, closed wooden crates with small crescent carvings, empty handcart, workshop windows, warm lantern light",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: toy-shop delivery wharf behind the canal fair, closed wooden crates with small crescent carvings, empty handcart, workshop windows, warm lantern light. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44759",
+    "lore": "A crescent-marked crate arrived at the canal fair after its workshop burned. The Possessed Doll stepped out before the seals were broken. Now an empty handcart travels the wharf each dusk, collecting orders no living maker took.",
+    "generatedNode": "1056:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/7c7b468b-3006-42fd-b40a-cf976604c632.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "cc4fd9cd215268c7064f5b91d6b8f3789c10a1c3"
+  },
+  {
+    "key": "03-07",
+    "variant": "twilight Covenant",
+    "name": "Headless Horseman",
+    "scene": "old toll gate where cobbled river road meets orchards, worn gatehouse and wet stone arch, autumn leaves, canal lights in distance, no people or horses",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: old toll gate where cobbled river road meets orchards, worn gatehouse and wet stone arch, autumn leaves, canal lights in distance, no people or horses. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44760",
+    "lore": "The toll road turns toward the orchards before it reaches the city. The Headless Horseman guards that bend, letting honest travelers pass. Those carrying a false oath hear hooves behind them until the last canal light disappears.",
+    "generatedNode": "1056:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/844006a9-1a28-45a7-b32a-7644f58ec67b.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "021cccc1543da8dbe0827ab852cefc45cbab7c6d"
+  },
+  {
+    "key": "03-08",
+    "variant": "twilight Covenant",
+    "name": "Cursed Nun",
+    "scene": "monastery bell stair descending toward a narrow watercourse, weathered limestone and hanging ivy, lit votive niches, cathedral roofline in blue evening distance",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: monastery bell stair descending toward a narrow watercourse, weathered limestone and hanging ivy, lit votive niches, cathedral roofline in blue evening distance. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44761",
+    "lore": "At twilight, the Cursed Nun descends the bell stair to wash ash from her hands. The narrow channel carries it toward the old bathhouse. Every evening it returns clear, though no rain has fallen and no gate has been opened.",
+    "generatedNode": "1056:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/6a7704a4-284d-4652-bbf6-5c406e80cafd.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "961f0a7a277fc1d12e33cee1c9978fb76c1ecfed"
+  },
+  {
+    "key": "03-09",
+    "variant": "twilight Covenant",
+    "name": "Evil Clown",
+    "scene": "closed canal fair, empty striped awnings along water, wooden landing and crescent-carved delivery crates, distant opera-house windows, last purple-orange dusk",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: closed canal fair, empty striped awnings along water, wooden landing and crescent-carved delivery crates, distant opera-house windows, last purple-orange dusk. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44762",
+    "lore": "The canal fair opens only when the opera windows go dark. Its Evil Clown unpacks crescent-marked crates and lays ten tickets on the empty stage. Each night, one disappears before the first lantern is lit along the wharf.",
+    "generatedNode": "1056:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/5262ec17-587e-4068-aecb-1ac3e0be194c.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "83b11317c01dd80392cec4f7104e7b59a618f6a4"
+  },
+  {
+    "key": "03-10",
+    "variant": "twilight Covenant",
+    "name": "Wheel Ghost",
+    "scene": "silent canal floodgate behind the well district, worn lock gates and tiled overflow channel, bathhouse arches reflected in dark water, pearl-blue evening mist",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: silent canal floodgate behind the well district, worn lock gates and tiled overflow channel, bathhouse arches reflected in dark water, pearl-blue evening mist. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44763",
+    "lore": "The Wheel Ghost waits where the bathhouse channel meets the floodgate. She listens to the river through its iron teeth. When the bells above fall silent, she turns the lock and sends one lost memory back toward the city.",
+    "generatedNode": "1057:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/b01a14a4-6810-45f2-84d7-54c5b82b5c64.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "655d1996be935dd9c5ee5178c962288c803bbff2"
+  },
+  {
+    "key": "04-01",
+    "variant": "Forbidden forest",
+    "name": "Count Vampire",
+    "scene": "ancient jungle terrace overtaken by pale orchids and hanging vines, wet carved stone and thick tropical foliage, red moon behind clouds, distant waterfall",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ancient jungle terrace overtaken by pale orchids and hanging vines, wet carved stone and thick tropical foliage, red moon behind clouds, distant waterfall. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44764",
+    "lore": "The Count's orchids bloom only beneath a red moon. Their roots drink from a terrace older than the jungle, where every broken stone bears a vanished guest's seal. He keeps the flowers alive, but never speaks the names they guard.",
+    "generatedNode": "1057:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/00ea2bd6-9832-4c44-9247-a0a2a8b4bcaa.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "7e554642bf3000ab613270c25e12e304090838be"
+  },
+  {
+    "key": "04-02",
+    "variant": "Forbidden forest",
+    "name": "Masked Killer",
+    "scene": "narrow ravine of black obsidian-like jungle rock, huge wet leaves and fallen log, deep black-green shadows, sparse amber fireflies, no moon or temple",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: narrow ravine of black obsidian-like jungle rock, huge wet leaves and fallen log, deep black-green shadows, sparse amber fireflies, no moon or temple. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44765",
+    "lore": "The ravine holds no trail, only leaves that turn after someone passes. The Masked Killer reads their wet edges by firefly light. He follows those who enter the jungle carrying a secret, and leaves no path for them to retrace.",
+    "generatedNode": "1057:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/17e44134-9510-4343-8e52-43912970e0be.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "453d65070628873adbf079b89d437d00e1275b8b"
+  },
+  {
+    "key": "04-03",
+    "variant": "Forbidden forest",
+    "name": "Scarecrow",
+    "scene": "misty bamboo clearing beneath giant strangler figs, pale moths around a hollow seedpod lantern, braided palm roots and soft smoky-yellow light",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: misty bamboo clearing beneath giant strangler figs, pale moths around a hollow seedpod lantern, braided palm roots and soft smoky-yellow light. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44766",
+    "lore": "Below the strangler figs, the Scarecrow tends a lantern made from a hollow seed. Pale moths gather around it bearing patterns of distant fields. He studies their wings for the road home, while roots quietly close the clearing.",
+    "generatedNode": "1057:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/68d446c2-061b-4d14-9ecf-8e05da560836.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "2ddd58bcd05330183a4199f7ee4eb7e6577eb1d1"
+  },
+  {
+    "key": "04-04",
+    "variant": "Forbidden forest",
+    "name": "Undead Monster",
+    "scene": "broken industrial survey platform swallowed by tropical buttress roots, half-buried old generator and oxidized iron braces, faint turquoise electric glow, rain",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: broken industrial survey platform swallowed by tropical buttress roots, half-buried old generator and oxidized iron braces, faint turquoise electric glow, rain. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44767",
+    "lore": "Roots have swallowed the survey camp, but its generator still gives one blue spark each night. The Undead Monster answers it from the trees. He guards the broken platform as if the expedition might yet return to finish him.",
+    "generatedNode": "1058:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/07b5f7bb-88e1-459a-84c6-7fdc7a7be9f5.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "29ea7a343ed578c1bd04a9e685ff777f21661c80"
+  },
+  {
+    "key": "04-05",
+    "variant": "Forbidden forest",
+    "name": "Grim Reaper",
+    "scene": "ancient jungle mushroom grove with enormous shelf fungi, a small dry island of dark earth, pale violet luminous spores and charcoal tree trunks",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: ancient jungle mushroom grove with enormous shelf fungi, a small dry island of dark earth, pale violet luminous spores and charcoal tree trunks. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44768",
+    "lore": "The fungal grove glows where no moonlight reaches. The Grim Reaper gathers its drifting spores into the folds of his shroud. Each carries the last breath of something the jungle has taken, and none is allowed to wander alone.",
+    "generatedNode": "1058:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/72a63946-505f-4c88-ba43-2fe7dfdb5981.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "f9ff19d242cc2cb265c1cbba2365c1ca035f7f5b"
+  },
+  {
+    "key": "04-06",
+    "variant": "Forbidden forest",
+    "name": "Possessed Doll",
+    "scene": "abandoned jungle expedition camp, collapsed canvas tent and overturned travel trunk, rusted compass and blank torn map, warm dim lantern in cobalt night",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned jungle expedition camp, collapsed canvas tent and overturned travel trunk, rusted compass and blank torn map, warm dim lantern in cobalt night. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44769",
+    "lore": "The expedition left its smallest trunk unopened. Rain rotted the tents, yet the Possessed Doll kept a lantern burning beside it. When travelers find the camp, their compass points to the trunk until someone offers to carry it.",
+    "generatedNode": "1058:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/645d40a7-d930-4cf6-aca5-ebfb35090dbe.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "2c8129525661aa25fcabfb43a58adfc580adc8ab"
+  },
+  {
+    "key": "04-07",
+    "variant": "Forbidden forest",
+    "name": "Headless Horseman",
+    "scene": "shallow black jungle lagoon with a submerged pale stone causeway, mangrove roots and giant water lilies, silvery moon reflected in still water",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: shallow black jungle lagoon with a submerged pale stone causeway, mangrove roots and giant water lilies, silvery moon reflected in still water. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels.",
+    "nodeId": "1043:44770",
+    "lore": "A pale causeway appears beneath the lagoon only when the moon is whole. The Headless Horseman rides it without disturbing the lilies. Beyond the mangroves waits a shore erased from every map, and the oath that keeps him riding.",
+    "generatedNode": "1058:5148",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/4a725b4a-2bb2-4452-ad1f-3a77b1dce0af.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "3564543cf92c2d56a3a2cb771f9a14b44270d4f4"
+  },
+  {
+    "key": "04-08",
+    "variant": "Forbidden forest",
+    "name": "Cursed Nun",
+    "scene": "tiny roofless chapel hidden deep in jungle, moss-covered stone steps and root-covered rail, hanging ferns, scattered votive candles and a narrow moonbeam",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: tiny roofless chapel hidden deep in jungle, moss-covered stone steps and root-covered rail, hanging ferns, scattered votive candles and a narrow moonbeam. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels. The distant view is dense tropical jungle, with no city skyline, castle or rows of spires.",
+    "nodeId": "1043:44771",
+    "lore": "The jungle chapel has no roof, but its candles never drown. The Cursed Nun tends them beneath hanging roots, praying for an expedition that vanished upstream. Each new fern unfurls in the shape of a hand asking to be found.",
+    "generatedNode": "1059:5145",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/eded88a0-3221-4c4f-8a19-563f54945330.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "dac07c3054a5c813f4e780278e29cf3e323f364c"
+  },
+  {
+    "key": "04-09",
+    "variant": "Forbidden forest",
+    "name": "Evil Clown",
+    "scene": "abandoned circus rigging tangled in dense jungle canopy, massive fallen tree across a hollow, ripped copper-striped awning and ember lanterns behind leaves",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: abandoned circus rigging tangled in dense jungle canopy, massive fallen tree across a hollow, ripped copper-striped awning and ember lanterns behind leaves. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels. The distant view is dense tropical jungle, with no city skyline, castle or rows of spires.",
+    "nodeId": "1043:44772",
+    "lore": "High in the canopy, abandoned circus ropes tighten without wind. The Evil Clown walks the fallen tree below and rings a cracked bell. Lanterns answer between the leaves, marking seats for an audience the jungle will not reveal.",
+    "generatedNode": "1059:5146",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/a012d51c-f058-49e5-bc2b-d76df4a0d6af.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "1539491417167e1441b8c54a48f8826ec0bef576"
+  },
+  {
+    "key": "04-10",
+    "variant": "Forbidden forest",
+    "name": "Wheel Ghost",
+    "scene": "tall jungle waterfall beside a broad flat rock, moonlit blue spray and drifting mist, huge wet tropical leaves, deep midnight shadows and quiet pool",
+    "prompt": "Create a premium cinematic dark fantasy environment painting for the background header of a Halloween trading card. Location: tall jungle waterfall beside a broad flat rock, moonlit blue spray and drifting mist, huge wet tropical leaves, deep midnight shadows and quiet pool. Wide 16:9 landscape composition, richly detailed believable materials, atmospheric depth, readable architectural or natural silhouettes in the upper half and sides, a calm dark central area where a circular badge will be overlaid. The setting tells the story without showing its inhabitant. Low-key painterly realism matching high-end gothic collectible card illustrations. Subtle neutral colors suitable for blue, purple and gold grade tints. Environment only: NO humans, NO characters, NO creatures, NO statues of people, NO faces, NO ghosts, NO dolls, NO horses, NO weapons held by anyone. No text, letters, logos, card borders, UI, collage or watermark. One coherent scene, no panels. The distant view is dense tropical jungle, with no city skyline, castle or rows of spires.",
+    "nodeId": "1043:44773",
+    "lore": "The waterfall hides a ledge that no trail reaches. There the Wheel Ghost listens to water falling from a river no one has crossed. At midnight, the spray carries footprints onto the rock, then washes them away before dawn.",
+    "generatedNode": "1059:5147",
+    "image": {
+      "url": "https://www.figma.com/api/mcp/asset/480d5c94-97e9-45fc-a3f7-b2e4facf8171.png",
+      "url_expires_in_days": 7,
+      "width": 1536,
+      "height": 864,
+      "format": "png",
+      "model": "gpt-image-2.5-flare"
+    },
+    "hash": "fce20a0cbfaa0217216e6ad3103aa54af8987614"
+  }
+]

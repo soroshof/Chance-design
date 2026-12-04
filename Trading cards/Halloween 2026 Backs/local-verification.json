@@ -1,0 +1,338 @@
+{
+  "report": {
+    "pngCount": 40,
+    "uniqueImages": 40,
+    "allImagesValid": true,
+    "totalImageBytes": 88863873,
+    "cards": 160,
+    "exactAverages": true,
+    "auditErrors": [],
+    "documents": [
+      "ATTRIBUTES.md",
+      "LORE_AND_BACKGROUNDS.md",
+      "README.md"
+    ]
+  },
+  "images": [
+    {
+      "file": "01-01.png",
+      "bytes": 2115889,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "309ac7051a46633c5bf8cb03ee49ae11f91142a861840836cd38260bcaaffbea"
+    },
+    {
+      "file": "01-02.png",
+      "bytes": 2177307,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "d6b4028850bcd4b2552c658278c9cea1838ee6ba4c373d379c0bce4cc999f1e7"
+    },
+    {
+      "file": "01-03.png",
+      "bytes": 2145897,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "3eff833738b3b17c17de3ed864f125c7ef1c8896c4f51930e4c8235a0e6f1462"
+    },
+    {
+      "file": "01-04.png",
+      "bytes": 2088521,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "c731c5bd91be350e443b60d253bcc3ec262498e84134c10170997294e1568522"
+    },
+    {
+      "file": "01-05.png",
+      "bytes": 2203806,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "f299ec131b091c30a17e90177f7e4cde3a3a9581a05eacb4a88bc0e154860bb2"
+    },
+    {
+      "file": "01-06.png",
+      "bytes": 1952655,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "dde917454119008547f6772f588db437b59c09df6c97d16c3ae5ea236fd21ca9"
+    },
+    {
+      "file": "01-07.png",
+      "bytes": 2323444,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "6ed61a4898386392e81271063ec5d2e3dada2329a2588bc35125b52dcc3e17ca"
+    },
+    {
+      "file": "01-08.png",
+      "bytes": 2204598,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "00133d9b27b65e9a41db9236484e67ff050453bb05056fd6eb926f1ff9b26ade"
+    },
+    {
+      "file": "01-09.png",
+      "bytes": 2343392,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "66ab4527c76869d0007a880eec958098c069cc19813cb32234bf7368068fab63"
+    },
+    {
+      "file": "01-10.png",
+      "bytes": 2282127,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "43538286eea57f727bbe4613434592ede58065e70a881c6a456daf0ab2cef54d"
+    },
+    {
+      "file": "02-01.png",
+      "bytes": 2662936,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "9d516bc112866ba5cad20c229e9ea74aa49fa27b718b130560cc1da08df20c78"
+    },
+    {
+      "file": "02-02.png",
+      "bytes": 2213276,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "4edd6b7f2bd024e3e9ae3f8e4f18b5a1e4e97e47046e7c319114776dbe1a4f85"
+    },
+    {
+      "file": "02-03.png",
+      "bytes": 2524333,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "9c342b8c952438ee89bf25fd3bb2cf7adfa8eef4212d484c08c123275e73f5fb"
+    },
+    {
+      "file": "02-04.png",
+      "bytes": 2346810,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "ef8eab623d1bfc237b974ba544cc29fdd8efba8fa440b26bc72d57abc32543c1"
+    },
+    {
+      "file": "02-05.png",
+      "bytes": 2031154,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "a5734da61c0b434553473e9de70373aa74390d269a4c58962799922eea21173f"
+    },
+    {
+      "file": "02-06.png",
+      "bytes": 2129697,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "a0b8a209371fe1eeef2541d610deb048752911dee2dd2a018f55691ccd3b1f41"
+    },
+    {
+      "file": "02-07.png",
+      "bytes": 2200403,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "5b0b0542f64d335b3e195f403f0bfc7f54ddd94c1dab457f58a158e71bf8b971"
+    },
+    {
+      "file": "02-08.png",
+      "bytes": 2322078,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "b8d92de982c11e64de69c5d35aaa19ee5e71beed3330590bfa685f30d20eaf8a"
+    },
+    {
+      "file": "02-09.png",
+      "bytes": 2144156,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "baee3e13a4dff3d717b75f4723ec5459367317b0a6e1555aff51e2907985796c"
+    },
+    {
+      "file": "02-10.png",
+      "bytes": 2217939,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "bb2c4f42458888b53cb588e99a769c5829c259c439b0203e6f7a4d4da45bcd66"
+    },
+    {
+      "file": "03-01.png",
+      "bytes": 2162256,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "6009e7828acd9e9b03dd3b0020ba6893f52a6e7d6239dffca7156633c07f0b11"
+    },
+    {
+      "file": "03-02.png",
+      "bytes": 2032974,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "620cbe107b16bbb13e7a2425e652a80e5c215dcf7fa964e6768ecf4949737264"
+    },
+    {
+      "file": "03-03.png",
+      "bytes": 2369657,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "c2f9f2b6ef10808c71540bc60f9dd6d69461bd1355eb43f3575967804e3c178b"
+    },
+    {
+      "file": "03-04.png",
+      "bytes": 2258128,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "93c475a52dab6117c9a27a72e63ff40c19334c372174d47290a60689dc4159f4"
+    },
+    {
+      "file": "03-05.png",
+      "bytes": 2219837,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "40767a65d91880fa6f20e3af9a54b80eb543085b11eef897fe27facd87f9890a"
+    },
+    {
+      "file": "03-06.png",
+      "bytes": 2247325,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "f9e6dfd812ae782ba6df0fef45b3310854011476be2bd6cad4972541ddbddfee"
+    },
+    {
+      "file": "03-07.png",
+      "bytes": 2421999,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "0610be8fe23f6580ae6853ff21631357a321698ee27f408d747eeb15b3e91e47"
+    },
+    {
+      "file": "03-08.png",
+      "bytes": 2438638,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "77a8baa56d8c364f20d568090e5284fb8989e81279735fdcee083fcff14fa1b5"
+    },
+    {
+      "file": "03-09.png",
+      "bytes": 2096177,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "64b6aa38f339b2fa24933d0bd11f74b7f21ace1917ed0066046543535d55909a"
+    },
+    {
+      "file": "03-10.png",
+      "bytes": 2161258,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "4172bfcdc230e43711922d000a5d677a68d54aae96762d62dee7103a94a75132"
+    },
+    {
+      "file": "04-01.png",
+      "bytes": 2240704,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "e74bc8e29e7fc3c6ea2f2e51d24273ca5a61467d7d5490d971c665b18bf8a4e5"
+    },
+    {
+      "file": "04-02.png",
+      "bytes": 1920529,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "d925351b31461c9e006f79749dbb69d2fc6226d535720d567cb703e7d84d568c"
+    },
+    {
+      "file": "04-03.png",
+      "bytes": 2242598,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "c803750c8a3f18176736773ba804c5549d06a3dfa94c458229321f7145be2eee"
+    },
+    {
+      "file": "04-04.png",
+      "bytes": 2239517,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "3cd321cf14ca63253b6d44c1ad3409489983a6e0af119169a1807c8ae4b3101b"
+    },
+    {
+      "file": "04-05.png",
+      "bytes": 2266763,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "b6b15eb6e252cb93271834f4570781c7e7bf82dc7701dcd6d89806bc7e52b807"
+    },
+    {
+      "file": "04-06.png",
+      "bytes": 2007352,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "13879ec4db94da7bdd40f51c29b96b3a59aac9e6f61b260afe5843bf384d8ab9"
+    },
+    {
+      "file": "04-07.png",
+      "bytes": 2182008,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "c6ffa58cc7eee03b006bb7847fecbdfac1884cc1a60839de5867e856f1252dbf"
+    },
+    {
+      "file": "04-08.png",
+      "bytes": 2443902,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "a7e4d06511f832cfd9c252db1a4fcba0c043a3890c3fc4f2d951f4b551603610"
+    },
+    {
+      "file": "04-09.png",
+      "bytes": 2186190,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "d85a177d022c71dcb22ccc9d083538669cd405068dc37c35a26034ec308dcdd2"
+    },
+    {
+      "file": "04-10.png",
+      "bytes": 2095643,
+      "width": 1536,
+      "height": 864,
+      "validPNG": true,
+      "hash": "ddfa0fb35e31551d2d99815f59e645d2a9f97ccc7f5d9dff25b36b21bb384d67"
+    }
+  ]
+}
